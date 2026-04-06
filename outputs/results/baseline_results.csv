@@ -1,0 +1,4 @@
+Model,Train Accuracy,Test Accuracy,F1 Score,Generalization Gap
+Random Forest,1.0,0.8667,0.8519,0.1333
+XGBoost,1.0,0.8667,0.8519,0.1333
+Logistic Regression,0.8523,0.8333,0.8148,0.019
